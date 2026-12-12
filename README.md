@@ -1,4 +1,4 @@
 # new-demo
 First Git Repository
 <br>
-Author - Tarushi 
+Author - Tarushi khandelwal 
